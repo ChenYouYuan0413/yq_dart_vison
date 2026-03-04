@@ -1,0 +1,17 @@
+ros__parameters:
+  h_min: 35
+  s_min: 50
+  v_min: 50
+  h_max: 200
+  s_max: 255
+  v_max: 255
+  offset_x: 0.0
+  offset_y: 0.0
+  bound_rate: 115200
+  usart_port: "/dev/ttyACM0"
+  use_serial: true
+  publish_debug_image: true
+  publish_compressed: true
+  publish_compressed_mask: true
+  image_topic: "/image_raw"
+  p_err: 1.0
